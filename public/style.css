@@ -1,0 +1,103 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  gap: 30px;
+  padding: 40px;
+}
+
+.container {
+  background-color: #fff;
+  padding: 30px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+.container.blue {
+  background-color: #0078ff;
+  color: #fff;
+}
+
+.container.red {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+h1 {
+  color: #0078ff;
+  margin-bottom: 5px;
+}
+
+.blue h1, .red h1 {
+  color: #fff;
+}
+
+.desc {
+  font-size: 16px;
+  color: #333;
+}
+
+.blue .desc, .red .desc {
+  color: #f4f8ff;
+}
+
+.price-box {
+  background-color: #f4f8ff;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.blue .price-box {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.red .price-box {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+button {
+  background-color: #0078ff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.blue button {
+  background-color: #fff;
+  color: #0078ff;
+}
+
+.red button {
+  background-color: #fff;
+  color: #ff4d4d;
+}
+
+button:hover {
+  background-color: #005ecc;
+}
+
+.blue button:hover {
+  background-color: #e0e0e0;
+}
+
+.red button:hover {
+  background-color: #ffe3e3;
+}
